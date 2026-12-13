@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>EtalaseKarya — Layanan Digital, Produk &amp; Alat Bantu Web</title>
+  <link rel="icon" type="image/svg+xml" href="/EKlogo.svg">
 
   <!-- Anti-FOUC Dark Mode Script (berjalan sebelum render) -->
   <script>
@@ -180,8 +181,9 @@
       <div class="max-w-6xl mx-auto px-md sm:px-lg h-16 flex items-center justify-between gap-md">
         <!-- Brand Logo / Text -->
         <a href="#hero" id="brand-name-link" class="inline-flex items-center gap-sm text-deep-slate dark:text-dark-on-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-royal-blue dark:focus-visible:outline-dark-primary rounded-sm">
-          <span class="inline-flex items-center justify-center w-8 h-8 rounded-DEFAULT bg-royal-blue dark:bg-dark-primary text-on-royal-blue dark:text-dark-on-primary">
-            <span class="material-symbols-outlined text-title-md" aria-hidden="true">grid_view</span>
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded-DEFAULT bg-crisp-white dark:bg-dark-surface-container-low border border-slate-border dark:border-dark-outline-variant p-1 shrink-0 overflow-hidden">
+            <img id="brand-logo-img" src="/EKlogo.svg" alt="Logo EtalaseKarya" class="w-full h-full object-contain" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-flex';">
+            <span class="material-symbols-outlined text-title-md text-royal-blue dark:text-dark-primary hidden" aria-hidden="true">grid_view</span>
           </span>
           <span id="public-brand-title" class="font-headline text-title-md text-deep-slate dark:text-dark-on-surface">EtalaseKarya</span>
         </a>
@@ -190,6 +192,7 @@
         <nav aria-label="Navigasi utama" class="hidden md:flex items-center gap-xl">
           <a href="#etalase" class="font-label text-label-lg text-slate-muted dark:text-dark-on-surface-variant hover:text-deep-slate dark:hover:text-dark-on-surface transition-colors duration-state-change ease-state-change">Layanan &amp; Alat</a>
           <a href="#keunggulan" class="font-label text-label-lg text-slate-muted dark:text-dark-on-surface-variant hover:text-deep-slate dark:hover:text-dark-on-surface transition-colors duration-state-change ease-state-change">Keunggulan</a>
+          <a href="#faq" class="font-label text-label-lg text-slate-muted dark:text-dark-on-surface-variant hover:text-deep-slate dark:hover:text-dark-on-surface transition-colors duration-state-change ease-state-change">FAQ</a>
           <a href="#kontak" class="font-label text-label-lg text-slate-muted dark:text-dark-on-surface-variant hover:text-deep-slate dark:hover:text-dark-on-surface transition-colors duration-state-change ease-state-change">Kontak</a>
         </nav>
 
@@ -217,6 +220,7 @@
         <div class="flex flex-col gap-xs">
           <a href="#etalase" class="px-sm py-2 rounded-sm font-label text-label-lg text-slate-muted dark:text-dark-on-surface-variant hover:text-deep-slate dark:hover:text-dark-on-surface hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-low">Layanan &amp; Alat</a>
           <a href="#keunggulan" class="px-sm py-2 rounded-sm font-label text-label-lg text-slate-muted dark:text-dark-on-surface-variant hover:text-deep-slate dark:hover:text-dark-on-surface hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-low">Keunggulan</a>
+          <a href="#faq" class="px-sm py-2 rounded-sm font-label text-label-lg text-slate-muted dark:text-dark-on-surface-variant hover:text-deep-slate dark:hover:text-dark-on-surface hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-low">FAQ</a>
           <a href="#kontak" class="px-sm py-2 rounded-sm font-label text-label-lg text-slate-muted dark:text-dark-on-surface-variant hover:text-deep-slate dark:hover:text-dark-on-surface hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-low">Kontak</a>
         </div>
       </nav>
@@ -402,24 +406,94 @@
         </div>
       </section>
 
+      <!-- 5b. Alur Kerja & Tanya Jawab (FAQ) -->
+      <section id="faq" class="py-2xl px-md sm:px-lg border-t border-slate-border dark:border-dark-outline-variant bg-crisp-white dark:bg-dark-surface-container-lowest transition-colors duration-state-change ease-state-change">
+        <div class="max-w-6xl mx-auto flex flex-col gap-xl">
+          <!-- 3-Step Workflow -->
+          <div class="flex flex-col gap-md">
+            <div class="max-w-xl">
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-deep-slate dark:text-dark-on-surface text-balance">
+                Cara Kerja &amp; Pemesanan
+              </h2>
+              <p class="font-body text-body-md text-slate-muted dark:text-dark-on-surface-variant mt-1">
+                Proses singkat dari mencoba fitur hingga diskusi langsung bersama kami.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-lg">
+              <div class="p-lg rounded-2xl bg-soft-slate dark:bg-dark-surface-container-low border border-slate-border dark:border-dark-outline-variant flex flex-col gap-xs">
+                <span class="font-mono text-mono-sm text-royal-blue dark:text-dark-primary">LANGKAH 01</span>
+                <h3 class="font-headline text-title-md text-deep-slate dark:text-dark-on-surface">Pilih &amp; Coba Preview</h3>
+                <p class="font-body text-body-md text-slate-muted dark:text-dark-on-surface-variant">
+                  Saring kategori katalog lalu klik <strong>Preview</strong> untuk menguji simulasi alat atau melihat alur kerja layanan.
+                </p>
+              </div>
+              <div class="p-lg rounded-2xl bg-soft-slate dark:bg-dark-surface-container-low border border-slate-border dark:border-dark-outline-variant flex flex-col gap-xs">
+                <span class="font-mono text-mono-sm text-royal-blue dark:text-dark-primary">LANGKAH 02</span>
+                <h3 class="font-headline text-title-md text-deep-slate dark:text-dark-on-surface">Sesuaikan Kebutuhan</h3>
+                <p class="font-body text-body-md text-slate-muted dark:text-dark-on-surface-variant">
+                  Cek rincian fitur dan spesifikasi item, atau salin ringkasan/tautan untuk dibagikan ke tim Anda.
+                </p>
+              </div>
+              <div class="p-lg rounded-2xl bg-soft-slate dark:bg-dark-surface-container-low border border-slate-border dark:border-dark-outline-variant flex flex-col gap-xs">
+                <span class="font-mono text-mono-sm text-emerald-green dark:text-dark-secondary">LANGKAH 03</span>
+                <h3 class="font-headline text-title-md text-deep-slate dark:text-dark-on-surface">Chat Langsung ke WhatsApp</h3>
+                <p class="font-body text-body-md text-slate-muted dark:text-dark-on-surface-variant">
+                  Klik tombol <strong>WhatsApp</strong> untuk terhubung langsung dengan pesan otomatis yang sudah terisi.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ Accordion -->
+          <div class="flex flex-col gap-sm max-w-3xl">
+            <h3 class="font-headline text-title-lg text-deep-slate dark:text-dark-on-surface mb-1">Pertanyaan Umum (FAQ)</h3>
+
+            <details class="group rounded-xl bg-soft-slate dark:bg-dark-surface-container-low border border-slate-border dark:border-dark-outline-variant p-md">
+              <summary class="flex items-center justify-between gap-md cursor-pointer list-none font-headline text-title-md text-deep-slate dark:text-dark-on-surface">
+                <span>Apakah alat bantu di katalog benar-benar gratis digunakan?</span>
+                <span class="material-symbols-outlined text-slate-muted dark:text-dark-on-surface-variant group-open:rotate-180 transition-transform">expand_more</span>
+              </summary>
+              <p class="mt-2 font-body text-body-md text-slate-muted dark:text-dark-on-surface-variant">
+                Ya, item berlabel <strong>Gratis</strong> pada kategori Alat Bantu dapat dicoba langsung di browser. Jika Anda membutuhkan kustomisasi logo, fitur tambahan, atau integrasi sistem internal, kami menyediakan layanan kustom terpisah.
+              </p>
+            </details>
+
+            <details class="group rounded-xl bg-soft-slate dark:bg-dark-surface-container-low border border-slate-border dark:border-dark-outline-variant p-md">
+              <summary class="flex items-center justify-between gap-md cursor-pointer list-none font-headline text-title-md text-deep-slate dark:text-dark-on-surface">
+                <span>Bagaimana alur pemesanan jasa landing page atau web app kustom?</span>
+                <span class="material-symbols-outlined text-slate-muted dark:text-dark-on-surface-variant group-open:rotate-180 transition-transform">expand_more</span>
+              </summary>
+              <p class="mt-2 font-body text-body-md text-slate-muted dark:text-dark-on-surface-variant">
+                Mulai dari konsultasi singkat via WhatsApp untuk menyamakan target bisnis, struktur halaman, dan estimasi waktu. Setelah disepakati, kami mulai pengerjaan dengan pembaruan progres berkala hingga rilis.
+              </p>
+            </details>
+
+            <details class="group rounded-xl bg-soft-slate dark:bg-dark-surface-container-low border border-slate-border dark:border-dark-outline-variant p-md">
+              <summary class="flex items-center justify-between gap-md cursor-pointer list-none font-headline text-title-md text-deep-slate dark:text-dark-on-surface">
+                <span>Apakah tampilan situs mendukung mode gelap (Dark Mode)?</span>
+                <span class="material-symbols-outlined text-slate-muted dark:text-dark-on-surface-variant group-open:rotate-180 transition-transform">expand_more</span>
+              </summary>
+              <p class="mt-2 font-body text-body-md text-slate-muted dark:text-dark-on-surface-variant">
+                Ya, klik tombol ikon bulan/matahari di pojok kanan atas navbar untuk beralih antara mode terang dan mode gelap. Preferensi Anda tersimpan otomatis di browser.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
     </main>
 
-    <!-- 6. Minimal Footer with Admin Access Trigger -->
+    <!-- 6. Minimal Footer -->
     <footer class="border-t border-slate-border dark:border-dark-outline-variant bg-crisp-white dark:bg-dark-surface-container-lowest py-lg px-md sm:px-lg transition-colors duration-state-change ease-state-change">
       <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-md text-center sm:text-left">
         <p class="font-label text-label-md text-slate-muted dark:text-dark-on-surface-variant">
           © 2026 <span id="public-footer-brand" class="text-deep-slate dark:text-dark-on-surface font-semibold">EtalaseKarya</span>. Seluruh hak cipta dilindungi.
         </p>
 
-        <div class="flex items-center flex-wrap justify-center gap-md">
-          <span id="public-footer-wa" class="font-mono text-mono-sm text-slate-muted dark:text-dark-on-surface-variant">
-            WhatsApp: +62 816-8474-68
-          </span>
-          <button id="open-admin-btn" type="button" title="Buka Dashboard Admin (Ctrl+Shift+A)" class="inline-flex items-center gap-xs px-3 py-1.5 rounded-md bg-soft-slate dark:bg-dark-surface-container-low text-slate-muted dark:text-dark-on-surface-variant hover:text-royal-blue dark:hover:text-dark-primary border border-slate-border dark:border-dark-outline-variant font-label text-label-md transition-colors">
-            <span class="material-symbols-outlined text-body-md" aria-hidden="true">admin_panel_settings</span>
-            <span>Admin Panel</span>
-          </button>
-        </div>
+        <span id="public-footer-wa" class="font-mono text-mono-sm text-slate-muted dark:text-dark-on-surface-variant">
+          WhatsApp: +62 816-8474-68
+        </span>
       </div>
     </footer>
 
@@ -715,53 +789,77 @@
         </section>
 
         <!-- TAB 3: EXPORT / IMPORT JSON & RESET DEFAULT -->
-        <section id="admin-tab-backup" hidden class="grid grid-cols-1 md:grid-cols-2 gap-lg">
-          <!-- Export JSON -->
-          <div class="p-lg rounded-2xl bg-crisp-white dark:bg-dark-surface-container-lowest border border-slate-border dark:border-dark-outline-variant flex flex-col justify-between gap-md">
-            <div class="flex flex-col gap-sm">
-              <div class="w-11 h-11 rounded-lg bg-royal-blue-soft dark:bg-dark-primary-container text-royal-blue dark:text-dark-primary inline-flex items-center justify-center">
-                <span class="material-symbols-outlined">download</span>
+        <section id="admin-tab-backup" hidden class="flex flex-col gap-lg">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-lg">
+            <!-- Export JSON -->
+            <div class="p-lg rounded-2xl bg-crisp-white dark:bg-dark-surface-container-lowest border border-slate-border dark:border-dark-outline-variant flex flex-col justify-between gap-md">
+              <div class="flex flex-col gap-sm">
+                <div class="w-11 h-11 rounded-lg bg-royal-blue-soft dark:bg-dark-primary-container text-royal-blue dark:text-dark-primary inline-flex items-center justify-center">
+                  <span class="material-symbols-outlined">download</span>
+                </div>
+                <h2 class="font-headline text-title-lg text-deep-slate dark:text-dark-on-surface">Export Backup JSON</h2>
+                <p class="font-body text-body-md text-slate-muted dark:text-dark-on-surface-variant">
+                  Unduh seluruh data katalog dan pengaturan toko dalam format file <code class="font-mono text-mono-sm">.json</code> untuk cadangan atau dipindahkan ke perangkat lain.
+                </p>
               </div>
-              <h2 class="font-headline text-title-lg text-deep-slate dark:text-dark-on-surface">Export Backup JSON</h2>
-              <p class="font-body text-body-md text-slate-muted dark:text-dark-on-surface-variant">
-                Unduh seluruh data katalog dan pengaturan toko dalam format file <code class="font-mono text-mono-sm">.json</code> untuk cadangan atau dipindahkan ke perangkat lain.
-              </p>
+              <div class="flex flex-wrap gap-sm">
+                <button id="export-json-btn" type="button" class="inline-flex items-center gap-xs px-md py-2.5 rounded-md bg-royal-blue dark:bg-dark-primary text-on-royal-blue dark:text-dark-on-primary font-label text-label-lg hover:opacity-90">
+                  <span class="material-symbols-outlined text-title-md">file_download</span>
+                  <span>Unduh File JSON</span>
+                </button>
+                <button id="copy-json-btn" type="button" class="inline-flex items-center gap-xs px-md py-2.5 rounded-md bg-soft-slate dark:bg-dark-surface-container-low text-deep-slate dark:text-dark-on-surface border border-slate-border dark:border-dark-outline-variant font-label text-label-lg hover:bg-light-surface-container-low">
+                  <span class="material-symbols-outlined text-title-md">content_copy</span>
+                  <span>Salin JSON</span>
+                </button>
+              </div>
             </div>
-            <div class="flex flex-wrap gap-sm">
-              <button id="export-json-btn" type="button" class="inline-flex items-center gap-xs px-md py-2.5 rounded-md bg-royal-blue dark:bg-dark-primary text-on-royal-blue dark:text-dark-on-primary font-label text-label-lg hover:opacity-90">
-                <span class="material-symbols-outlined text-title-md">file_download</span>
-                <span>Unduh File JSON</span>
-              </button>
-              <button id="copy-json-btn" type="button" class="inline-flex items-center gap-xs px-md py-2.5 rounded-md bg-soft-slate dark:bg-dark-surface-container-low text-deep-slate dark:text-dark-on-surface border border-slate-border dark:border-dark-outline-variant font-label text-label-lg hover:bg-light-surface-container-low">
-                <span class="material-symbols-outlined text-title-md">content_copy</span>
-                <span>Salin JSON</span>
-              </button>
+
+            <!-- Import JSON -->
+            <div class="p-lg rounded-2xl bg-crisp-white dark:bg-dark-surface-container-lowest border border-slate-border dark:border-dark-outline-variant flex flex-col justify-between gap-md">
+              <div class="flex flex-col gap-sm">
+                <div class="w-11 h-11 rounded-lg bg-emerald-soft dark:bg-dark-secondary-container text-light-secondary dark:text-dark-secondary inline-flex items-center justify-center">
+                  <span class="material-symbols-outlined">upload_file</span>
+                </div>
+                <h2 class="font-headline text-title-lg text-deep-slate dark:text-dark-on-surface">Import / Pulihkan Data JSON</h2>
+                <p class="font-body text-body-md text-slate-muted dark:text-dark-on-surface-variant">
+                  Pilih file cadangan <code class="font-mono text-mono-sm">.json</code> untuk memulihkan katalog dan pengaturan toko. Anda juga dapat mengembalikan data ke pengaturan awal.
+                </p>
+              </div>
+              <div class="flex flex-wrap items-center gap-sm">
+                <label class="inline-flex items-center gap-xs px-md py-2.5 rounded-md bg-emerald-green dark:bg-dark-secondary text-on-emerald-green dark:text-dark-on-secondary font-label text-label-lg hover:opacity-90 cursor-pointer">
+                  <span class="material-symbols-outlined text-title-md">file_upload</span>
+                  <span>Pilih File JSON</span>
+                  <input id="import-json-input" type="file" accept=".json,application/json" class="hidden">
+                </label>
+
+                <button id="reset-factory-btn" type="button" class="inline-flex items-center gap-xs px-md py-2.5 rounded-md bg-crisp-white dark:bg-dark-surface-container-low text-light-error dark:text-dark-error border border-slate-border dark:border-dark-outline-variant font-label text-label-lg hover:bg-red-50 dark:hover:bg-red-950/30">
+                  <span class="material-symbols-outlined text-title-md">restart_alt</span>
+                  <span>Reset Data Bawaan</span>
+                </button>
+              </div>
             </div>
           </div>
 
-          <!-- Import JSON -->
-          <div class="p-lg rounded-2xl bg-crisp-white dark:bg-dark-surface-container-lowest border border-slate-border dark:border-dark-outline-variant flex flex-col justify-between gap-md">
-            <div class="flex flex-col gap-sm">
-              <div class="w-11 h-11 rounded-lg bg-emerald-soft dark:bg-dark-secondary-container text-light-secondary dark:text-dark-secondary inline-flex items-center justify-center">
-                <span class="material-symbols-outlined">upload_file</span>
-              </div>
-              <h2 class="font-headline text-title-lg text-deep-slate dark:text-dark-on-surface">Import / Pulihkan Data JSON</h2>
-              <p class="font-body text-body-md text-slate-muted dark:text-dark-on-surface-variant">
-                Pilih file cadangan <code class="font-mono text-mono-sm">.json</code> untuk memulihkan katalog dan pengaturan toko. Anda juga dapat mengembalikan data ke pengaturan awal.
-              </p>
+          <!-- GitHub + Vercel Deploy Checklist -->
+          <div class="p-lg rounded-2xl bg-crisp-white dark:bg-dark-surface-container-lowest border border-slate-border dark:border-dark-outline-variant flex flex-col gap-sm">
+            <div class="flex items-center justify-between gap-sm flex-wrap">
+              <h3 class="font-headline text-title-md text-deep-slate dark:text-dark-on-surface flex items-center gap-xs">
+                <span class="material-symbols-outlined text-royal-blue dark:text-dark-primary text-title-lg">cloud_upload</span>
+                <span>Checklist Deploy GitHub &rarr; Vercel</span>
+              </h3>
+              <span class="font-mono text-label-md text-light-secondary dark:text-dark-secondary">Static Ready</span>
             </div>
-            <div class="flex flex-wrap items-center gap-sm">
-              <label class="inline-flex items-center gap-xs px-md py-2.5 rounded-md bg-emerald-green dark:bg-dark-secondary text-on-emerald-green dark:text-dark-on-secondary font-label text-label-lg hover:opacity-90 cursor-pointer">
-                <span class="material-symbols-outlined text-title-md">file_upload</span>
-                <span>Pilih File JSON</span>
-                <input id="import-json-input" type="file" accept=".json,application/json" class="hidden">
-              </label>
-
-              <button id="reset-factory-btn" type="button" class="inline-flex items-center gap-xs px-md py-2.5 rounded-md bg-crisp-white dark:bg-dark-surface-container-low text-light-error dark:text-dark-error border border-slate-border dark:border-dark-outline-variant font-label text-label-lg hover:bg-red-50 dark:hover:bg-red-950/30">
-                <span class="material-symbols-outlined text-title-md">restart_alt</span>
-                <span>Reset Data Bawaan</span>
-              </button>
-            </div>
+            <ul class="grid grid-cols-1 md:grid-cols-3 gap-sm pt-xs font-body text-body-md text-slate-muted dark:text-dark-on-surface-variant">
+              <li class="p-sm rounded-lg bg-soft-slate dark:bg-dark-surface-container-low border border-slate-border dark:border-dark-outline-variant">
+                <strong>1. File Root Repo:</strong> Pastikan <code class="font-mono text-mono-sm">index.html</code> dan <code class="font-mono text-mono-sm">EKlogo.svg</code> berada di folder utama repository GitHub.
+              </li>
+              <li class="p-sm rounded-lg bg-soft-slate dark:bg-dark-surface-container-low border border-slate-border dark:border-dark-outline-variant">
+                <strong>2. Akses Admin:</strong> Buka <code class="font-mono text-mono-sm">/#admin</code> atau tekan <code class="font-mono text-mono-sm">Ctrl+Shift+A</code> (tidak ada tombol admin di footer publik).
+              </li>
+              <li class="p-sm rounded-lg bg-soft-slate dark:bg-dark-surface-container-low border border-slate-border dark:border-dark-outline-variant">
+                <strong>3. Cadangan Data:</strong> Ekspor JSON sebelum update besar, karena perubahan katalog disimpan di <code class="font-mono text-mono-sm">localStorage</code> browser.
+              </li>
+            </ul>
           </div>
         </section>
 
@@ -856,10 +954,17 @@
 
       <!-- Modal Sticky Bottom Action Bar -->
       <div class="px-lg py-md border-t border-slate-border dark:border-dark-outline-variant bg-soft-slate/80 dark:bg-dark-surface-container-low flex flex-wrap items-center justify-between gap-md">
-        <button id="modal-switch-preview-btn" type="button" class="inline-flex items-center justify-center gap-sm px-md py-2.5 rounded-md bg-crisp-white dark:bg-dark-surface-container text-deep-slate dark:text-dark-on-surface border border-slate-border dark:border-dark-outline-variant font-label text-label-lg hover:bg-light-surface-container-low dark:hover:bg-dark-outline transition-colors">
-          <span class="material-symbols-outlined text-title-md">visibility</span>
-          <span id="modal-switch-btn-text">Buka Preview Aplikasi</span>
-        </button>
+        <div class="flex flex-wrap items-center gap-sm">
+          <button id="modal-switch-preview-btn" type="button" class="inline-flex items-center justify-center gap-sm px-md py-2.5 rounded-md bg-crisp-white dark:bg-dark-surface-container text-deep-slate dark:text-dark-on-surface border border-slate-border dark:border-dark-outline-variant font-label text-label-lg hover:bg-light-surface-container-low dark:hover:bg-dark-outline transition-colors">
+            <span class="material-symbols-outlined text-title-md">visibility</span>
+            <span id="modal-switch-btn-text">Buka Preview Aplikasi</span>
+          </button>
+
+          <button id="modal-copy-link-btn" type="button" class="inline-flex items-center justify-center gap-xs px-md py-2.5 rounded-md bg-soft-slate dark:bg-dark-surface-container-low text-deep-slate dark:text-dark-on-surface border border-slate-border dark:border-dark-outline-variant font-label text-label-lg hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container transition-colors">
+            <span class="material-symbols-outlined text-title-md">link</span>
+            <span>Salin Link</span>
+          </button>
+        </div>
 
         <a id="modal-wa-btn" data-wa-track="modal" href="https://wa.me/62816847468" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-sm px-lg py-2.5 rounded-md bg-emerald-green dark:bg-dark-secondary text-on-emerald-green dark:text-dark-on-secondary font-label text-label-lg hover:opacity-95 transition-colors ml-auto">
           <span class="material-symbols-outlined text-title-md">chat</span>
@@ -1498,7 +1603,9 @@
       var sandboxContainer = document.getElementById('preview-sandbox-container');
       var switchPreviewBtn = document.getElementById('modal-switch-preview-btn');
       var switchBtnText = document.getElementById('modal-switch-btn-text');
+      var copyLinkBtn = document.getElementById('modal-copy-link-btn');
       var activeModalTab = 'detail';
+      var currentModalItem = null;
 
       function setModalTab(tab) {
         activeModalTab = tab;
@@ -1782,7 +1889,7 @@
       function openCatalogModal(itemId, initialTab) {
         var item = catalogItems.find(function (x) { return x.id === itemId; });
         if (!item || !modal) return;
-
+        currentModalItem = item;
         if (initialTab === 'preview') {
           metrics.previewOpens = (metrics.previewOpens || 0) + 1;
           saveJson(STORAGE_KEYS.METRICS, metrics);
@@ -1860,6 +1967,14 @@
           setModalTab(nextTab);
         });
       }
+      if (copyLinkBtn) {
+        copyLinkBtn.addEventListener('click', function () {
+          var baseUrl = window.location.origin + window.location.pathname;
+          var shareUrl = currentModalItem ? (baseUrl + '#item-' + currentModalItem.id) : baseUrl;
+          copyToClipboard(shareUrl);
+          showToast('Tautan item disalin ke clipboard');
+        });
+      }
       if (modalCloseBtn) modalCloseBtn.addEventListener('click', closeCatalogModal);
       if (modalBackdrop) modalBackdrop.addEventListener('click', closeCatalogModal);
 
@@ -1904,127 +2019,138 @@
         renderPublicCatalog();
       }
 
-      // Open triggers: Footer button, Hash #admin, Shortcut Ctrl+Shift+A
-      document.getElementById('open-admin-btn').addEventListener('click', showAdminView);
+      // Open triggers: Hash #admin, Shortcut Ctrl+Shift+A
       document.getElementById('back-to-store-from-login').addEventListener('click', showPublicView);
       document.getElementById('admin-view-public-btn').addEventListener('click', showPublicView);
-
-      window.addEventListener('hashchange', function () {
-        if (window.location.hash === '#admin') showAdminView();
-      });
 
       document.addEventListener('keydown', function (e) {
         if (e.ctrlKey && e.shiftKey && (e.key === 'A' || e.key === 'a')) {
           e.preventDefault();
-          if (adminView.hasAttribute('hidden')) showAdminView();
-          else showPublicView();
-        }
-        if (e.key === 'Escape') {
+          if (adminView.hasAttribute('hidden')) {
+            showAdminView();
+          } else {
+            showPublicView();
+          }
+        } else if (e.key === 'Escape') {
           if (!modal.hasAttribute('hidden')) closeCatalogModal();
           if (!adminItemModal.hasAttribute('hidden')) closeAdminItemModal();
           if (!confirmModal.hasAttribute('hidden')) closeConfirm();
         }
       });
 
-      // Login PIN Form
+      window.addEventListener('hashchange', function () {
+        if (window.location.hash === '#admin') {
+          showAdminView();
+        } else if (window.location.hash && window.location.hash.indexOf('#item-') === 0) {
+          var targetId = window.location.hash.replace('#item-', '');
+          if (catalogItems.some(function (x) { return x.id === targetId; })) {
+            showPublicView();
+            openCatalogModal(targetId, 'detail');
+          }
+        }
+      });
+
+      // Login & Logout Handlers
       document.getElementById('admin-login-form').addEventListener('submit', function (e) {
         e.preventDefault();
         var entered = document.getElementById('admin-pin-input').value.trim();
+        var errEl = document.getElementById('admin-login-error');
         if (entered === adminPin) {
           try { sessionStorage.setItem(STORAGE_KEYS.SESSION, 'authenticated'); } catch (err) {}
-          document.getElementById('admin-login-error').setAttribute('hidden', '');
+          errEl.setAttribute('hidden', '');
           adminLoginScreen.setAttribute('hidden', '');
           adminWorkspace.removeAttribute('hidden');
           refreshAdminDashboard();
           showToast('Berhasil masuk ke Dashboard Admin');
         } else {
-          document.getElementById('admin-login-error').removeAttribute('hidden');
-          document.getElementById('admin-pin-input').select();
+          errEl.removeAttribute('hidden');
         }
       });
 
-      // Logout
       document.getElementById('admin-logout-btn').addEventListener('click', function () {
-        try { sessionStorage.removeItem(STORAGE_KEYS.SESSION); } catch (e) {}
-        showToast('Sesi admin diakhiri');
+        try { sessionStorage.removeItem(STORAGE_KEYS.SESSION); } catch (err) {}
         showPublicView();
+        showToast('Sesi admin telah keluar');
       });
 
-      // Admin Sub-Tabs Navigation
-      var adminNavTabs = document.querySelectorAll('.admin-nav-tab');
+      // Admin Tab Navigation
+      var adminTabs = document.querySelectorAll('.admin-nav-tab');
       var adminTabSections = {
         catalog: document.getElementById('admin-tab-catalog'),
         settings: document.getElementById('admin-tab-settings'),
         backup: document.getElementById('admin-tab-backup')
       };
 
-      adminNavTabs.forEach(function (tabBtn) {
+      adminTabs.forEach(function (tabBtn) {
         tabBtn.addEventListener('click', function () {
           var target = tabBtn.getAttribute('data-admin-tab');
-          adminNavTabs.forEach(function (b) {
-            var active = b === tabBtn;
+          adminTabs.forEach(function (other) {
+            var active = other === tabBtn;
             if (active) {
-              b.classList.add('border-royal-blue', 'dark:border-dark-primary', 'text-royal-blue', 'dark:text-dark-primary');
-              b.classList.remove('border-transparent', 'text-slate-muted', 'dark:text-dark-on-surface-variant');
+              other.classList.remove('border-transparent', 'text-slate-muted', 'dark:text-dark-on-surface-variant');
+              other.classList.add('border-royal-blue', 'dark:border-dark-primary', 'text-royal-blue', 'dark:text-dark-primary');
             } else {
-              b.classList.remove('border-royal-blue', 'dark:border-dark-primary', 'text-royal-blue', 'dark:text-dark-primary');
-              b.classList.add('border-transparent', 'text-slate-muted', 'dark:text-dark-on-surface-variant');
+              other.classList.remove('border-royal-blue', 'dark:border-dark-primary', 'text-royal-blue', 'dark:text-dark-primary');
+              other.classList.add('border-transparent', 'text-slate-muted', 'dark:text-dark-on-surface-variant');
             }
           });
-          Object.keys(adminTabSections).forEach(function (k) {
-            if (k === target) adminTabSections[k].removeAttribute('hidden');
-            else adminTabSections[k].setAttribute('hidden', '');
+          Object.keys(adminTabSections).forEach(function (key) {
+            if (key === target) adminTabSections[key].removeAttribute('hidden');
+            else adminTabSections[key].setAttribute('hidden', '');
           });
         });
       });
 
-      // KPI Renderer
+      // KPI Rendering
       function renderAdminKPIs() {
-        var total = catalogItems.length;
-        var featuredCount = catalogItems.filter(function (i) { return i.featured; }).length;
-        var countAlat = catalogItems.filter(function (i) { return i.category === 'Alat Bantu'; }).length;
-        var countJasa = catalogItems.filter(function (i) { return i.category === 'Jasa'; }).length;
-        var countProd = catalogItems.filter(function (i) { return i.category === 'Produk Digital'; }).length;
+        var totalEl = document.getElementById('kpi-total-items');
+        if (!totalEl) return;
+        totalEl.textContent = catalogItems.length;
 
-        document.getElementById('kpi-total-items').textContent = total;
-        document.getElementById('kpi-category-breakdown').textContent = countAlat + ' Alat • ' + countJasa + ' Jasa • ' + countProd + ' Produk';
-        document.getElementById('kpi-featured-items').textContent = featuredCount;
+        var alatCount = catalogItems.filter(function (i) { return i.category === 'Alat Bantu'; }).length;
+        var jasaCount = catalogItems.filter(function (i) { return i.category === 'Jasa'; }).length;
+        var produkCount = catalogItems.filter(function (i) { return i.category === 'Produk Digital'; }).length;
+        document.getElementById('kpi-category-breakdown').textContent = alatCount + ' Alat • ' + jasaCount + ' Jasa • ' + produkCount + ' Produk';
+
+        var featCount = catalogItems.filter(function (i) { return i.featured; }).length;
+        document.getElementById('kpi-featured-items').textContent = featCount;
+
         document.getElementById('kpi-wa-clicks').textContent = metrics.waClicks || 0;
         document.getElementById('kpi-preview-opens').textContent = metrics.previewOpens || 0;
-        document.getElementById('kpi-wa-number').textContent = formatDisplayPhone(storeSettings.waNumber);
+        document.getElementById('kpi-wa-number').textContent = '+' + normalizeWaNumber(storeSettings.waNumber);
       }
 
       document.getElementById('reset-analytics-btn').addEventListener('click', function () {
         metrics = { waClicks: 0, previewOpens: 0 };
         saveJson(STORAGE_KEYS.METRICS, metrics);
         renderAdminKPIs();
-        showToast('Penghitung klik berhasil di-reset');
+        showToast('Statistik klik berhasil direset');
       });
 
-      // Admin Catalog Table Render
-      var adminTbody = document.getElementById('admin-catalog-tbody');
+      // Admin Catalog Table & CRUD
       var adminSearchIn = document.getElementById('admin-search-input');
-      var adminCatSelect = document.getElementById('admin-filter-category');
-      var adminSortSelect = document.getElementById('admin-sort-select');
+      var adminFilterCat = document.getElementById('admin-filter-category');
+      var adminSortSel = document.getElementById('admin-sort-select');
+      var adminTbody = document.getElementById('admin-catalog-tbody');
 
-      var previewLabels = {
+      var PREVIEW_LABELS = {
         invoice: 'Simulasi Invoice',
         walink: 'Generator Link WA',
         margin: 'Kalkulator Margin',
-        dashboard: 'UI Dashboard',
+        dashboard: 'Pratinjau UI',
         workflow: 'Alur Jasa'
       };
 
       function renderAdminCatalogTable() {
         if (!adminTbody) return;
         var q = (adminSearchIn.value || '').trim().toLowerCase();
-        var cat = adminCatSelect.value;
-        var sort = adminSortSelect.value;
+        var cat = adminFilterCat.value;
+        var sort = adminSortSel.value;
 
         var list = catalogItems.filter(function (item) {
-          var okCat = cat === 'Semua' || item.category === cat;
-          var okQ = !q || item.title.toLowerCase().indexOf(q) !== -1 || item.tagline.toLowerCase().indexOf(q) !== -1;
-          return okCat && okQ;
+          var matchCat = cat === 'Semua' || item.category === cat;
+          var matchQ = !q || item.title.toLowerCase().indexOf(q) !== -1 || item.tagline.toLowerCase().indexOf(q) !== -1;
+          return matchCat && matchQ;
         });
 
         if (sort === 'featured') {
@@ -2036,43 +2162,38 @@
         }
 
         if (list.length === 0) {
-          adminTbody.innerHTML = '<tr><td colspan="6" class="py-xl text-center text-slate-muted dark:text-dark-on-surface-variant">Tidak ada item yang cocok dengan filter.</td></tr>';
+          adminTbody.innerHTML = '<tr><td colspan="6" class="py-8 px-md text-center text-slate-muted dark:text-dark-on-surface-variant">Tidak ada item katalog yang cocok.</td></tr>';
           return;
         }
 
         adminTbody.innerHTML = list.map(function (item) {
-          var starClass = item.featured
-            ? 'bg-emerald-soft dark:bg-dark-secondary-container text-on-emerald-soft dark:text-dark-on-secondary-container'
-            : 'bg-soft-slate dark:bg-dark-surface-container-low text-slate-muted dark:text-dark-on-surface-variant border border-slate-border dark:border-dark-outline-variant';
-
           return (
-            '<tr class="hover:bg-soft-slate/60 dark:hover:bg-dark-surface-container-low/50 transition-colors">' +
+            '<tr class="hover:bg-soft-slate/60 dark:hover:bg-dark-surface-container-low/60 transition-colors">' +
               '<td class="py-3 px-md">' +
                 '<div class="font-headline text-title-md text-deep-slate dark:text-dark-on-surface">' + item.title + '</div>' +
                 '<div class="font-body text-label-md text-slate-muted dark:text-dark-on-surface-variant line-clamp-1 max-w-xs">' + item.tagline + '</div>' +
               '</td>' +
               '<td class="py-3 px-md whitespace-nowrap">' +
-                '<span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-royal-blue-soft dark:bg-dark-primary-container text-on-royal-blue-soft dark:text-dark-on-primary-container font-label text-label-md">' + item.category + '</span>' +
+                '<span class="px-2.5 py-1 rounded-full bg-royal-blue-soft dark:bg-dark-primary-container text-on-royal-blue-soft dark:text-dark-on-primary-container font-label text-label-md">' + item.category + '</span>' +
               '</td>' +
               '<td class="py-3 px-md whitespace-nowrap">' +
                 '<div class="font-mono text-mono-sm text-deep-slate dark:text-dark-on-surface">' + item.price + '</div>' +
                 '<div class="font-label text-label-md text-slate-muted dark:text-dark-on-surface-variant">' + item.meta + '</div>' +
               '</td>' +
               '<td class="py-3 px-md whitespace-nowrap font-label text-label-md text-slate-muted dark:text-dark-on-surface-variant">' +
-                (previewLabels[item.previewType] || 'Alur Jasa') +
+                (PREVIEW_LABELS[item.previewType] || item.previewType) +
               '</td>' +
-              '<td class="py-3 px-md text-center whitespace-nowrap">' +
-                '<button type="button" data-toggle-featured="' + item.id + '" title="Klik untuk ubah status unggulan" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full font-label text-label-md transition-colors ' + starClass + '">' +
-                  '<span class="material-symbols-outlined text-body-md">' + (item.featured ? 'star' : 'star_outline') + '</span>' +
-                  '<span>' + (item.featured ? 'Ya' : 'Tidak') + '</span>' +
+              '<td class="py-3 px-md text-center">' +
+                '<button type="button" data-toggle-featured="' + item.id + '" title="Ubah status unggulan" class="inline-flex items-center justify-center w-8 h-8 rounded-full ' + (item.featured ? 'bg-emerald-soft dark:bg-dark-secondary-container text-light-secondary dark:text-dark-secondary' : 'bg-soft-slate dark:bg-dark-surface-container text-slate-muted') + '">' +
+                  '<span class="material-symbols-outlined text-title-md">' + (item.featured ? 'star' : 'star_outline') + '</span>' +
                 '</button>' +
               '</td>' +
               '<td class="py-3 px-md text-right whitespace-nowrap">' +
                 '<div class="inline-flex items-center gap-xs">' +
-                  '<button type="button" data-edit-item="' + item.id + '" aria-label="Edit ' + item.title + '" class="inline-flex items-center justify-center w-8 h-8 rounded-md bg-soft-slate dark:bg-dark-surface-container-low text-royal-blue dark:text-dark-primary border border-slate-border dark:border-dark-outline-variant hover:bg-royal-blue-soft">' +
+                  '<button type="button" data-edit-item="' + item.id + '" title="Edit item" class="p-2 rounded-md bg-soft-slate dark:bg-dark-surface-container text-deep-slate dark:text-dark-on-surface hover:text-royal-blue dark:hover:text-dark-primary">' +
                     '<span class="material-symbols-outlined text-title-md">edit</span>' +
                   '</button>' +
-                  '<button type="button" data-delete-item="' + item.id + '" aria-label="Hapus ' + item.title + '" class="inline-flex items-center justify-center w-8 h-8 rounded-md bg-soft-slate dark:bg-dark-surface-container-low text-light-error dark:text-dark-error border border-slate-border dark:border-dark-outline-variant hover:bg-red-50 dark:hover:bg-red-950/30">' +
+                  '<button type="button" data-delete-item="' + item.id + '" title="Hapus item" class="p-2 rounded-md bg-soft-slate dark:bg-dark-surface-container text-light-error dark:text-dark-error hover:bg-red-50 dark:hover:bg-red-950/30">' +
                     '<span class="material-symbols-outlined text-title-md">delete</span>' +
                   '</button>' +
                 '</div>' +
@@ -2083,31 +2204,28 @@
       }
 
       adminSearchIn.addEventListener('input', renderAdminCatalogTable);
-      adminCatSelect.addEventListener('change', renderAdminCatalogTable);
-      adminSortSelect.addEventListener('change', renderAdminCatalogTable);
+      adminFilterCat.addEventListener('change', renderAdminCatalogTable);
+      adminSortSel.addEventListener('change', renderAdminCatalogTable);
 
-      // Admin CRUD Modal
+      // Admin Item Modal Form
       var adminItemModal = document.getElementById('admin-item-modal');
       var adminItemBackdrop = document.getElementById('admin-item-backdrop');
-      var adminItemClose = document.getElementById('admin-item-close');
-      var adminItemCancel = document.getElementById('admin-item-cancel');
       var adminItemForm = document.getElementById('admin-item-form');
 
       function openAdminItemModal(item) {
-        document.getElementById('admin-form-title').textContent = item ? 'Edit Item Katalog' : 'Tambah Item Katalog Baru';
+        document.getElementById('admin-form-title').textContent = item ? 'Edit Item Katalog' : 'Tambah Item Katalog';
         document.getElementById('item-form-id').value = item ? item.id : '';
         document.getElementById('item-form-title').value = item ? item.title : '';
         document.getElementById('item-form-category').value = item ? item.category : 'Alat Bantu';
         document.getElementById('item-form-price').value = item ? item.price : '';
         document.getElementById('item-form-meta').value = item ? item.meta : '';
-        document.getElementById('item-form-preview').value = item ? (item.previewType || 'workflow') : 'invoice';
+        document.getElementById('item-form-preview').value = item ? (item.previewType || 'invoice') : 'invoice';
         document.getElementById('item-form-tagline').value = item ? item.tagline : '';
         document.getElementById('item-form-longdesc').value = item ? item.longDesc : '';
         document.getElementById('item-form-features').value = item && item.features ? item.features.join('\n') : '';
         document.getElementById('item-form-specs').value = item && item.specs ? item.specs.join('\n') : '';
-        document.getElementById('item-form-watext').value = item ? item.waText : 'Halo ' + storeSettings.brandName + ', saya tertarik dengan layanan ini.';
-        document.getElementById('item-form-featured').checked = item ? !!item.featured : false;
-
+        document.getElementById('item-form-watext').value = item ? item.waText : '';
+        document.getElementById('item-form-featured').checked = item ? Boolean(item.featured) : false;
         adminItemModal.removeAttribute('hidden');
       }
 
@@ -2116,48 +2234,10 @@
       }
 
       document.getElementById('admin-add-item-btn').addEventListener('click', function () { openAdminItemModal(null); });
-      adminItemClose.addEventListener('click', closeAdminItemModal);
-      adminItemCancel.addEventListener('click', closeAdminItemModal);
+      document.getElementById('admin-item-close').addEventListener('click', closeAdminItemModal);
+      document.getElementById('admin-item-cancel').addEventListener('click', closeAdminItemModal);
       adminItemBackdrop.addEventListener('click', closeAdminItemModal);
 
-      adminItemForm.addEventListener('submit', function (e) {
-        e.preventDefault();
-        var existingId = document.getElementById('item-form-id').value;
-        var title = document.getElementById('item-form-title').value.trim();
-        var featuresRaw = document.getElementById('item-form-features').value.split('\n').map(function (s) { return s.trim(); }).filter(Boolean);
-        var specsRaw = document.getElementById('item-form-specs').value.split('\n').map(function (s) { return s.trim(); }).filter(Boolean);
-
-        var payload = {
-          id: existingId || ('item-' + Date.now()),
-          title: title,
-          category: document.getElementById('item-form-category').value,
-          price: document.getElementById('item-form-price').value.trim(),
-          meta: document.getElementById('item-form-meta').value.trim(),
-          previewType: document.getElementById('item-form-preview').value,
-          tagline: document.getElementById('item-form-tagline').value.trim(),
-          longDesc: document.getElementById('item-form-longdesc').value.trim(),
-          features: featuresRaw.length ? featuresRaw : ['Dukungan langsung via WhatsApp', 'Siap digunakan segera'],
-          specs: specsRaw.length ? specsRaw : ['Responsif di ponsel dan desktop'],
-          waText: document.getElementById('item-form-watext').value.trim(),
-          featured: document.getElementById('item-form-featured').checked
-        };
-
-        if (existingId) {
-          var idx = catalogItems.findIndex(function (x) { return x.id === existingId; });
-          if (idx !== -1) catalogItems[idx] = payload;
-          showToast('Item berhasil diperbarui');
-        } else {
-          catalogItems.unshift(payload);
-          showToast('Item baru ditambahkan ke etalase');
-        }
-
-        saveJson(STORAGE_KEYS.CATALOG, catalogItems);
-        closeAdminItemModal();
-        refreshAdminDashboard();
-        renderPublicCatalog();
-      });
-
-      // Table Row Actions (Toggle Featured, Edit, Delete)
       adminTbody.addEventListener('click', function (e) {
         var toggleBtn = e.target.closest('[data-toggle-featured]');
         if (toggleBtn) {
@@ -2166,9 +2246,10 @@
           if (target) {
             target.featured = !target.featured;
             saveJson(STORAGE_KEYS.CATALOG, catalogItems);
-            refreshAdminDashboard();
+            renderAdminCatalogTable();
+            renderAdminKPIs();
             renderPublicCatalog();
-            showToast(target.featured ? 'Ditandai sebagai Unggulan' : 'Status Unggulan dilepas');
+            showToast(target.featured ? 'Ditandai sebagai unggulan' : 'Status unggulan dilepas');
           }
           return;
         }
@@ -2188,17 +2269,60 @@
           if (itemToDel) {
             openConfirm(
               'Hapus Item Katalog?',
-              'Item "' + itemToDel.title + '" akan dihapus permanen dari etalase publik.',
+              'Item "' + itemToDel.title + '" akan dihapus permanen dari etalase.',
               function () {
                 catalogItems = catalogItems.filter(function (x) { return x.id !== delId; });
                 saveJson(STORAGE_KEYS.CATALOG, catalogItems);
-                refreshAdminDashboard();
+                renderAdminCatalogTable();
+                renderAdminKPIs();
                 renderPublicCatalog();
                 showToast('Item berhasil dihapus');
               }
             );
           }
         }
+      });
+
+      adminItemForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var existingId = document.getElementById('item-form-id').value.trim();
+        var titleVal = document.getElementById('item-form-title').value.trim();
+        var slugId = existingId || (titleVal.toLowerCase().replace(/[^a-z0-9]+/g, '-') + '-' + Date.now().toString().slice(-4));
+
+        var featuresList = document.getElementById('item-form-features').value
+          .split('\n').map(function (s) { return s.trim(); }).filter(Boolean);
+        var specsList = document.getElementById('item-form-specs').value
+          .split('\n').map(function (s) { return s.trim(); }).filter(Boolean);
+
+        var payload = {
+          id: slugId,
+          title: titleVal,
+          category: document.getElementById('item-form-category').value,
+          price: document.getElementById('item-form-price').value.trim(),
+          meta: document.getElementById('item-form-meta').value.trim(),
+          previewType: document.getElementById('item-form-preview').value,
+          tagline: document.getElementById('item-form-tagline').value.trim(),
+          longDesc: document.getElementById('item-form-longdesc').value.trim(),
+          features: featuresList.length ? featuresList : ['Siap digunakan sesuai kebutuhan bisnis Anda'],
+          specs: specsList.length ? specsList : ['Dukungan konsultasi langsung via WhatsApp'],
+          waText: document.getElementById('item-form-watext').value.trim(),
+          featured: document.getElementById('item-form-featured').checked
+        };
+
+        if (existingId) {
+          var idx = catalogItems.findIndex(function (x) { return x.id === existingId; });
+          if (idx !== -1) catalogItems[idx] = payload;
+          showToast('Perubahan item disimpan');
+        } else {
+          catalogItems.unshift(payload);
+          showToast('Item baru berhasil ditambahkan');
+        }
+
+        saveJson(STORAGE_KEYS.CATALOG, catalogItems);
+        closeAdminItemModal();
+        renderAdminCatalogTable();
+        renderAdminKPIs();
+        renderPublicCatalog();
       });
 
       // Settings & PIN Forms
@@ -2337,6 +2461,11 @@
 
       if (window.location.hash === '#admin') {
         showAdminView();
+      } else if (window.location.hash && window.location.hash.indexOf('#item-') === 0) {
+        var bootItemId = window.location.hash.replace('#item-', '');
+        if (catalogItems.some(function (x) { return x.id === bootItemId; })) {
+          openCatalogModal(bootItemId, 'detail');
+        }
       }
     })();
   </script>
